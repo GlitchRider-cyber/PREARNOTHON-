@@ -9,7 +9,7 @@ function updateMarquee(scroll) {
 function updateTiers() {
   const s = sceneOf('sponsors'); if (!s.vis) return;
   tierEls.forEach((t, i) => {
-    const e = smooth(clamp((s.p - i * 0.03) / 0.2));
+    const e = smooth(clamp((s.p - i * 0.015) / 0.1));
     t.style.transform = `translate3d(0,${((1 - e) * 50).toFixed(1)}px,0)`;
     t.style.opacity = (0.15 + 0.85 * e).toFixed(2);
   });

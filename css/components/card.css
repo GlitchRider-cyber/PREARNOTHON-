@@ -1,5 +1,5 @@
 /* ============ CARDS ============ */
-.card{position:relative;background:rgba(12,12,9,.78);border:1px solid var(--line);border-radius:22px;padding:22px;text-align:left;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .2s}
+.card{position:relative;background:rgba(12,12,9,.86);border:1px solid var(--line);border-radius:22px;padding:22px;text-align:left;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .2s}
 .card::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from var(--ang),transparent 0 62%,var(--yellow) 82%,var(--yellow-soft) 90%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude;opacity:0;transition:opacity .35s;animation:spinang 4s linear infinite;pointer-events:none}
 .card::after{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(255,214,10,.13),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
 .card>*{position:relative;z-index:1}
